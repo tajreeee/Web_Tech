@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Jannatul Ferdous Tajree - CV</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Noto+Serif:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+    
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Base styles for the body of the page. This sets the default font, background color, and text color for the entire page. */
+body {
+    font-family: 'Open Sans', sans-serif;
+    background: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Main container for the CV */
+.cv-container {
+    max-width: 900px;
+    margin: 40px auto;
+    display: flex;
+    background: #fff;
+    border: 1px solid #000;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Styles for the left-hand column */
+.left-panel {
+    flex: 1; 
+    padding: 30px;
+    background-color: #2b2b2b; 
+    color: #f1f1f1; 
+    border-right: 1px solid #ccc;
+    position: relative;
+}
+
+/* Styles for the main titles inside the left panel. */
+.left-panel .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #f1f1f1;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #b08968; 
+    padding-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+/* Styles for the contact information, like phone, email, and GitHub links. */
+.left-panel .contact-info p, .left-panel .contact-info a {
+    font-size: 14px;
+    color: #f1f1f1;
+    text-decoration: none;
+    margin-bottom: 5px;
+}
+
+/*Custom bullet points for skill lists*/
+
+.left-panel .skills ul, .left-panel .soft-skills ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.left-panel .skills ul li, .left-panel .soft-skills ul li {
+    font-size: 14px;
+    margin-bottom: 5px;
+    position: relative;
+    padding-left: 15px; 
+}
+
+
+/* This creates a custom bullet point */
+.left-panel .skills ul li::before, .left-panel .soft-skills ul li::before {
+    content: '•'; 
+    position: absolute;
+    left: 0;
+    color: #b08968; 
+    font-weight: bold;
+}
+
+/* Styles for individual education entries. */
+.left-panel .education-item {
+    margin-bottom: 10px;
+}
+
+.left-panel .education-item strong {
+    font-size: 15px;
+    display: block;
+    color: #f1f1f1;
+}
+
+.left-panel .education-item span {
+    font-size: 13px;
+    color: #b0b0b0;
+}
+
+/*Styles for the right-hand column */
+.right-panel {
+
+    padding: 30px;
+    background: #fff;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Styles for the profile picture and its container. */
+.profile-img-container {
+    margin-bottom: 25px;
+    position: relative;
+    border: 1px solid #000;
+    background-color: #fff;
+}
+
+.profile-img-container img {
+    width: 100%; 
+    display: block;
+}
+
+
+.cv-header {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #000; 
+}
+
+.cv-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: #000;
+    text-transform: uppercase;
+    line-height: 1;
+}
+
+.cv-header p {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    color: #555;
+    font-weight: 600;
+    margin-top: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* General styles for all section containers in the right panel. */
+.section {
+    margin-bottom: 25px;
+}
+
+/* Styles for the titles of each section*/
+.section-title {
+    font-family: 'Noto Serif', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #000;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #000; 
+    padding-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+
+.section-content p {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+
+.projects .project-item {
+    margin-bottom: 15px;
+}
+
+.projects .project-item strong {
+    display: block;
+    font-size: 15px;
+    color: #000;
+    margin-bottom: 3px;
+}
+
+.projects .project-item p {
+    font-size: 13px;
+    color: #555;
+}
+</style>
+</head>
+<body>
+<div class="cv-container">
+    <div class="left-panel">
+        <div class="profile-img-container">
+            <img src="tajree (2).jpeg" alt="Tajree Photo" class="profile-img">
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">CONTACT</h2>
+            <div class="section-content contact-info">
+                <p>Email: <a href="mailto:jannatultajree02@gmail.com">jannatultajree02@gmail.com</a></p>
+                <p>Phone: 01742072496</p>
+                <p>GitHub: <a href="https://github.com/tajreeee" target="_blank">github.com/tajreeee</a></p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">SKILLS</h2>
+            <div class="section-content skills">
+                <ul>
+                    <li>C, C++</li>
+                    <li>Java, Dart</li>
+                    <li>HTML, CSS & JavaScript</li>
+                    <li>DSA & OOP</li>
+                    <li>Problem Solving</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">SOFT SKILLS</h2>
+            <div class="section-content soft-skills">
+                <ul>
+                    <li>Fluent in English (spoken & written)</li>
+                    <li>Excellent public speaking & communication</li>
+                    <li>Dedicated team player</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="right-panel">
+        <div class="cv-header">
+            <h1>Jannatul Ferdous Tajree</h1>
+            <p>3rd Year Software Engineering Student</p>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">ABOUT ME</h2>
+            <div class="section-content">
+                <p>Highly motivated Software Engineering student with strong problem-solving skills, experience in app development, and a passion for learning new technologies. Responsible, quick learner, and an excellent team player.</p>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">EDUCATION</h2>
+            <div class="section-content">
+                <div class="education-item">
+                    <strong>BSc in Software Engineering</strong>
+                    <span>Shahjalal University of Science and Technology (2023–Present)</span>
+                </div>
+                <div class="education-item">
+                    <strong>HSC :</strong>
+                    <span>MC College, Sylhet — GPA: 5.00 (2021)</span>
+                </div>
+                <div class="education-item">
+                    <strong>SSC :</strong>
+                    <span>Govt. Agragami Girls High School & College — GPA: 5.00 (2019)</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">PROJECTS</h2>
+            <div class="section-content projects">
+                <div class="project-item">
+                    <strong> Snake Game (SDL)</strong>
+                    <p>Developed a classic Snake game using C++ and SDL with smooth movement, collision handling, and scoring system.</p>
+                </div>
+                <div class="project-item">
+                    <strong> Virus Vanguard (Java)</strong>
+                    <p>Turn-based strategy game using JavaFX with AI enemy logic, power-ups, and interactive UI.</p>
+                </div>
+                <div class="project-item">
+                    <strong> Study Abroad Guidance App (Flutter)</strong>
+                    <p>Android app guiding students for US higher studies with Firebase integration, deadline tracking, and community features.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
